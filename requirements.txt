@@ -1,0 +1,14 @@
+# Neural Network from Scratch - Dependencies
+
+# Core dependency (required)
+numpy>=1.21.0
+
+# Visualization (optional but recommended)
+matplotlib>=3.5.0
+
+# For MNIST dataset loading (optional)
+scikit-learn>=1.0.0
+
+# For running tests (optional)
+pytest>=7.0.0
+
